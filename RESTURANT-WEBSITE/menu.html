@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoftGrid Bistro - Home</title>
+  <link rel="icon" href="https://img.icons8.com/color/48/restaurant.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">SoftGrid Bistro</div>
+    <ul class="nav-links">
+       <ul class="nav-links">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="menu.html" class="active">Menu</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="track.html">Track Order</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+    </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu">
+      <h1>Our Menu</h1>
+      
+      <input type="text" id="searchInput" placeholder="Search dishes...">
+      
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fastfood">Fast Food</button>
+        <button class="filter-btn" data-filter="bbq">BBQ</button>
+        <button class="filter-btn" data-filter="pizza">Pizza</button>
+        <button class="filter-btn" data-filter="burgers">Burgers</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card" data-category="pizza">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800" alt="Pizza">
+          <h3>Margherita Pizza</h3>
+          <p>Fresh tomato, mozzarella, basil</p>
+          <div class="price-wrap">
+  <span class="price">Rs 899</span>
+  <a href="order.html" class="order-btn-mini">ORDER NOW</a>
+</div>
+        </div>
+
+        <div class="menu-card" data-category="burgers">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" alt="Burger">
+          <h3>Zinger Burger</h3>
+          <p>Crispy chicken with special sauce</p>
+          <div class="price-wrap">
+  <span class="price">Rs 549</span>
+  <a href="order.html" class="order-btn-mini">ORDER NOW</a>
+</div>
+        </div>
+
+        <div class="menu-card" data-category="bbq">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800" alt="BBQ">
+          <h3>Chicken Tikka</h3>
+          <p>Charcoal grilled chicken tikka</p>
+          <div class="price-wrap">
+  <span class="price">Rs 799</span>
+  <a href="order.html" class="order-btn-mini">ORDER NOW</a>
+</div>
+        </div>
+          
+        <div class="menu-card" data-category="fastfood">
+  <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?w=800&h=600&fit=crop" alt="French Fries">
+  <h3>French Fries</h3>
+  <p>Crispy golden fries with sauce</p>
+  <div class="price-wrap">
+  <span class="price">Rs 299</span>
+  <a href="order.html" class="order-btn-mini">ORDER NOW</a>
+</div>
+</div>
+
+<div class="menu-card" data-category="drinks">
+  <img src="https://img.freepik.com/free-photo/close-up-cold-drink-with-ice_23-2148317663.jpg?w=800" alt="Cold Drink">
+  <h3>Cold Drink</h3>
+  <p>Chilled soft drink 500ml</p>
+  <div class="price-wrap">
+  <span class="price">Rs 120</span>
+  <a href="order.html" class="order-btn-mini">ORDER NOW</a>
+</div>
+</div>
+
+<div class="menu-card" data-category="desserts">
+  <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800" alt="Dessert">
+  <h3>Chocolate Brownie</h3>
+  <p>Warm brownie with ice cream</p>
+  <div class="price-wrap">
+  <span class="price">Rs 399</span>
+  <a href="order.html" class="order-btn-mini">ORDER NOW</a>
+</div>
+</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 SoftGrid Bistro. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order - SoftGrid Bistro</title>
+  <link rel="icon" href="https://img.icons8.com/color/48/restaurant.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">SoftGrid Bistro</div>
+    <ul class="nav-links">
+       <<ul class="nav-links">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="menu.html" class="active">Menu</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="track.html">Track Order</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="order-section">
+      <h1>Place Your Order</h1>
+      <p class="contact-subtitle">Select dishes from menu and place your order</p>
+      
+      <div class="order-grid">
+        <!-- Order Form -->
+        <div class="order-form-box">
+          <h3>Customer Details</h3>
+          <form id="orderForm">
+            <input type="text" id="customerName" placeholder="Your Full Name" required>
+            <span class="error" id="custNameError"></span>
+
+            <input type="tel" id="customerPhone" placeholder="Phone: 03xx-xxxxxxx" required>
+            <span class="error" id="custPhoneError"></span>
+
+            <textarea id="customerAddress" placeholder="Delivery Address" rows="3" required></textarea>
+            <span class="error" id="custAddrError"></span>
+
+           <label for="paymentMethod">Payment Method</label>
+
+<select id="paymentMethod" required>
+  <option value="">Select Payment Method</option>
+  <option value="JazzCash">JazzCash</option>
+  <option value="EasyPaisa">EasyPaisa</option>
+  <option value="Bank Card">Bank Card</option>
+  <option value="Cash on Delivery">Cash on Delivery</option>
+</select>
+
+<span class="error" id="paymentError"></span>
+
+            <button type="submit" class="btn">Place Order</button>
+          </form>
+          <p id="orderSuccess" class="success"></p>
+        </div>
+
+        <!-- Order Info -->
+        <div class="contact-info-box">
+          <h3>Order Info</h3>
+          <div class="info-item">
+            <strong>📦 Delivery Time:</strong>
+            <p>30-45 minutes in Gujrat city</p>
+          </div>
+          <div class="info-item">
+            <strong>💰 Payment:</strong>
+            <p>You can pay using any available payment method</p>
+          </div>
+          <div class="info-item">
+            <strong>📞 Call for help:</strong>
+            <p>+92 300 1234567</p>
+          </div>
+          <div class="info-item">
+            <strong>📝 Note:</strong>
+            <p>Enter this Order ID on the “Track Order” page to track your order.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SoftGrid Bistro. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

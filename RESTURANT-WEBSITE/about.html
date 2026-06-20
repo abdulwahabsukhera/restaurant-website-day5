@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoftGrid Bistro - Home</title>
+  <link rel="icon" href="https://img.icons8.com/color/48/restaurant.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">SoftGrid Bistro</div>
+      <ul class="nav-links">
+      <ul class="nav-links">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="menu.html" class="active">Menu</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="track.html">Track Order</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <h1>Contact Us</h1>
+      <p class="contact-subtitle">Have a question or want to book a table? We're here for you!</p>
+      
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form-box">
+          <h3>Send Message</h3>
+          <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <span class="error" id="nameError"></span>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+            <span class="error" id="emailError"></span>
+
+            <input type="text" id="subject" placeholder="Subject" required>
+            <span class="error" id="subjectError"></span>
+
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <span class="error" id="messageError"></span>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+          <p id="successMsg" class="success"></p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info-box">
+          <h3>Get In Touch</h3>
+          <div class="info-item">
+            <strong>📍 Address:</strong>
+            <p>G.T Road, Near Railway Station, Gujrat, Punjab, Pakistan</p>
+          </div>
+          <div class="info-item">
+            <strong>📞 Phone:</strong>
+            <p>+92 300 1234567</p>
+          </div>
+          <div class="info-item">
+            <strong>📧 Email:</strong>
+            <p>info@softgridbistro.com</p>
+          </div>
+          <div class="info-item">
+            <strong>🕒 Timings:</strong>
+            <p>Mon - Sun: 11:00 AM - 11:00 PM</p>
+          </div>
+
+          <!-- Google Map Embedded - Optional -->
+          <div class="map-box">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3398.5!2d74.776!3d32.574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391fede6!2sGujrat!5e0!3m2!1sen!2s!4v1234567890" 
+              width="100%" 
+              height="250" 
+              style="border:0; border-radius:10px;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SoftGrid Bistro. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

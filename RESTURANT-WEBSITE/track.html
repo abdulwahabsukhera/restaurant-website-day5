@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Order - SoftGrid Bistro</title>
+  <link rel="icon" href="https://img.icons8.com/color/48/restaurant.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">SoftGrid Bistro</div>
+    <ul class="nav-links">
+      <ul class="nav-links">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="menu.html" class="active">Menu</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="track.html">Track Order</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="order-section">
+      <h1>Track Your Order</h1>
+      <p class="contact-subtitle">Enter your Order ID to check status</p>
+      
+      <div class="track-box">
+        <input type="text" id="trackInput" placeholder="Enter Order ID like SGB-12345">
+        <button onclick="trackOrder()" class="btn">Track Now</button>
+        <p id="trackResult"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SoftGrid Bistro. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
